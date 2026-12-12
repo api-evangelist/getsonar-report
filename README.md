@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SONAR KYB is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://getsonar.report/
+SONAR KYB provides KYB due‑diligence data on vendors, partners and resellers by querying public company registers across 30 countries. It returns registry records, owners, sanctions lists, PEP and adverse media information within minutes, and supplies a receipt for each source. The service offers one free report per user and charges €0.01 per additional company lookup, with volume pricing for teams. Built by UF Insula Ltd in England and Wales, SONAR KYB aims to help compliance teams outside AML regulation quickly verify business partners.
+
+**Areas:** Company · KYB · Compliance · Due Diligence · API
+
+## SONAR KYB on APIs.io
+
+Everything profiled for SONAR KYB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getsonar-report/](https://apis.io/providers/getsonar-report/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [SONAR KYB Agents API](https://apis.io/apis/getsonar-report/getsonar-report-agents-api/) — The agents API from SONAR KYB, for agents.
+- [SONAR KYB Auth API](https://apis.io/apis/getsonar-report/getsonar-report-auth-api/) — The auth API from SONAR KYB, for auth.
+- [SONAR KYB Companies API](https://apis.io/apis/getsonar-report/getsonar-report-companies-api/) — The companies API from SONAR KYB, for companies.
+- [SONAR KYB Meta API](https://apis.io/apis/getsonar-report/getsonar-report-meta-api/) — The meta API from SONAR KYB, for meta.
+- [SONAR KYB Usage API](https://apis.io/apis/getsonar-report/getsonar-report-usage-api/) — The usage API from SONAR KYB, for usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SONAR KYB Agentic Access](https://apis.io/agentic-access/getsonar-report/getsonar-report-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CompanyLookupRequest](https://apis.io/schemas/getsonar-report/getsonar-report-company-lookup-request/)
+- [CompanyLookupResponse](https://apis.io/schemas/getsonar-report/getsonar-report-company-lookup-response/)
+- [FindingsRequest](https://apis.io/schemas/getsonar-report/getsonar-report-findings-request/)
+- [FindingsResponse](https://apis.io/schemas/getsonar-report/getsonar-report-findings-response/)
+- [OfficersResponse](https://apis.io/schemas/getsonar-report/getsonar-report-officers-response/)
+- [RunRequest](https://apis.io/schemas/getsonar-report/getsonar-report-run-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Getsonar Report Context](https://apis.io/jsonld/getsonar-report/getsonar-report-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SONAR KYB API Rules](https://apis.io/rules/getsonar-report/getsonar-report-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SONAR KYB Authentication](https://apis.io/security/getsonar-report/getsonar-report-authentication/)
+- [SONAR KYB Domain Security](https://apis.io/security/getsonar-report/getsonar-report-domain-security/)
+- [SONAR KYB Trust Center](https://apis.io/security/getsonar-report/getsonar-report-trust-center/)
+- [SONAR KYB Vulnerability Disclosure](https://apis.io/security/getsonar-report/getsonar-report-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SONAR KYB Plans Pricing](https://apis.io/plans/getsonar-report/getsonar-report-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SONAR KYB Rate Limits](https://apis.io/rate-limits/getsonar-report/getsonar-report-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://getsonar.report/)
+- [Documentation](https://api.getsonar.report/docs)
+- [Getting started](https://getsonar.report/guides/kyb-checklist-vendor-onboarding)
+- [Pricing](https://getsonar.report/pricing)
+- [Security](https://getsonar.report/security)
+- [Compliance](https://getsonar.report/security)
+- [Terms of service](https://getsonar.report/terms)
+- [Privacy policy](https://getsonar.report/privacy)
+
+## API Evangelist rating
+
+**Kin Score 65.4** — strong · rubric 0.30.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 66.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.7 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 71.9 |
+
+**Agent readiness 41.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getsonar-report/](https://apis.io/providers/getsonar-report/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SONAR KYB: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/getsonar-report/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
